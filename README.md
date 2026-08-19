@@ -244,11 +244,10 @@ funcionalidades sendo implementadas, testadas e aprimoradas.
 `GitHub`
 
 GitHub:\
-https://github.com/JulianDiel
+https://github.com/jdiel92
 
 LinkedIn:\
-https://www.linkedin.com/in/julian-diel-654331389/
-
+](https://www.linkedin.com/in/juliandiel92/)
 ------------------------------------------------------------------------
 
 ## 📄 Licença
