@@ -149,12 +149,9 @@ LeadFlow/
 Esta seção será atualizada com imagens do dashboard e das principais
 funcionalidades do sistema.
 
-```{=html}
-<!--
-Exemplo:
 
-![Dashboard LeadFlow](./docs/dashboard.png)
--->
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/482d5a3b-b466-4699-8dd5-d213b66ea035" />
+
 ```
 
 ------------------------------------------------------------------------
